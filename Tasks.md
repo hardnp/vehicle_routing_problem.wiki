@@ -52,7 +52,7 @@ This page includes list of tasks:
   - Manual run should be sufficient for now (ideal is a CI builder e.g. [Travis](https://travis-ci.com/))
   - Extremely important going forward: pre-commit verification that new code didn't break existing stuff (regression)
 
-* [Must have] Add performance tests
+* [Must have] Add performance (with regards to objective function) tests
   - Depends (partially) on instance generator
   - Find several different test instances and convert them to `.csv` format
   - Add python(?) script to run `vrp_solver` on multiple instances (of different sizes)
