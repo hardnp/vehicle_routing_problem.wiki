@@ -27,7 +27,7 @@ This page includes list of tasks:
   - Solution class should represent 1+ routes
   - Two solutions should be comparable (via objective function value)
 
-* [andrgolubev] Implement Objective Function computation
+* Implement Objective Function computation
   - Computes objective value for given Solution
 
 * Implement `CsvParser::save_output()`
