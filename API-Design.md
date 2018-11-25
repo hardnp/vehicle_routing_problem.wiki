@@ -35,7 +35,7 @@ Presumably, the API should be a factory method of some kind of at least abstract
 
 Optimal solution construction, similarly to initial solution, may be implemented with different (meta-)heuristics and approaches.
 
-It makes sense in future to be able to switch between implementations (during separate solver runs) to benchmark which heuristics work better with what instances. APIs:
+It makes sense in future to be able to switch between implementations (during separate solver runs) to benchmark which heuristics work better with used test instances. APIs:
 * `Solution construct_optimal_solution(Problem prob, Solution baseline, string heuristics)` - constructs optimal solution with specified heuristics from `Problem` instance given baseline `Solution` instance
 
 ## Application side usage
