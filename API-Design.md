@@ -1,6 +1,6 @@
 # VRP solving library API Design
 
-This page presents high-level API (Application Programming Interface) design and shows major aspects of working with the library.
+This page presents high-level API (Application Programming Interface) design of the library and shows major aspects of working with the library.
 
 ## Basic components
 
